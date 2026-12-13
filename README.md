@@ -8,4 +8,4 @@ Technical commodity prices: a sine wave with slow growth, without market congest
 python3 main.py
 python3 -m unittest test_strategy.py
 
-main.py печатает сделки и пишет chart.html.
+main.py prints trades and writes chart.html.
